@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [Unreleased]
+
+### Changed
+- Dark/light toggle is now an animated sun-and-moon switch; the new theme spreads from the
+  switch across the page. Respects `prefers-reduced-motion`; falls back to a short cross-fade
+  in browsers without view transitions.
+
 ## [0.1.0] — 2026-06-04
 
 Initial public release.
